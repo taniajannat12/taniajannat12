@@ -12,8 +12,21 @@ Currently, I am improving my frontend and backend development skills.
 
 ## 💻 Skills
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,mongodb,firebase,tailwind,git,github,vscode" />
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html" width="30"/> HTML &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=css" width="30"/> CSS &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=js" width="30"/> JavaScript &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=react" width="30"/> React &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs" width="30"/> Next.js &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nodejs" width="30"/> Node.js &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=express" width="30"/> Express.js &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mongodb" width="30"/> MongoDB &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=firebase" width="30"/> Firebase &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=tailwind" width="30"/> Tailwind CSS &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=git" width="30"/> Git &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" width="30"/> GitHub &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode" width="30"/> VS Code
 </p>
 ## Current Activities
 
